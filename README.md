@@ -271,10 +271,26 @@ pet-astra-yao/
 |-- test/                 # node:test + Pillow 回归
 |-- assets/atlas-source/  # 图集母版、逐行裁块、注册与打包清单
 |-- docs/                 # 需求文档、复查记录、逐状态预览、本文用图
+|-- node_modules/         # 依赖（junction → D:\Repos\Artifacts\pet-astra-yao\node_modules）
 |-- pet.json              # Codex 宠物清单
 |-- spritesheet.webp      # 图集（同时被 DSH 以 /spritesheet 提供）
 `-- USAGE.md              # Codex 桌面端安装说明
 ```
+
+## 本地产物（不进 Git）
+
+这个仓库里被 `.gitignore` 忽略的字节**不在仓库里**，在 `D:\Repos\Artifacts\pet-astra-yao\`：
+
+| 仓库路径 | 现在是什么 | 说明 |
+| --- | --- | --- |
+| `node_modules\` | **junction** → 产物库同名路径 | `sharp@0.35.5`；依赖解析照旧，`npm install` 也写到产物库 |
+| `.tmp-*`（13 目录 + 8 文件，共 353 MB） | 已搬到产物库，**未回挂** | 一次性草稿；`git grep -E '\.tmp-'` 在 tracked 文件里零命中 |
+| `scripts\__pycache__\` | 已搬到 `_ephemeral\pycache\` | Python 会重建，仍被忽略 |
+
+- 逐项清单：`D:\Repos\Artifacts\pet-astra-yao\MANIFEST.csv`（含文件数、体积、能否重建）。
+- 跨项目规则：`D:\Repos\AGENTS.md`。
+- ⚠️ **不要 `git clean -xfd`**——它会顺着 junction 删掉产物库里的 `node_modules`。先 `cmd /c rmdir node_modules`。
+- 链接丢了不是数据丢了：`New-Item -ItemType Junction -Path node_modules -Target D:\Repos\Artifacts\pet-astra-yao\node_modules`。
 
 ## 素材与权利
 
