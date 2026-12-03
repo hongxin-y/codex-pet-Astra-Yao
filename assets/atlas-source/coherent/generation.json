@@ -38,9 +38,9 @@
     },
     "jumping": {
       "row": 4,
-      "prompt": "Archived instruction summary: edit five copies of the complete idle mother into a SMALL hop with anticipation, ascent, apex, descent, landing; preserve master head, torso, leg and staff proportions; reserve transparent sixth slot. Replaced the earlier high-jump candidate that required excessive cell shrinkage.",
-      "source": "assets/atlas-source/coherent/raw/jumping.png",
-      "sha256": "167d7757b136de861f93988ad2d356ea97af29fc77ace435b9156f0d83c3418b"
+      "source": "assets/atlas-source/coherent/raw/curtsy.png",
+      "sha256": "4c54d0a6248c80715a7d5c264bb75fc508d39ce0fa2b9e77928e351e2a1c9d5a",
+      "prompt": "Generation summary: Three complete solo stage-curtsy poses based on the idle master. Gather the skirt, bend both knees and lower the head, then rise and release the skirt. Anchor the gold microphone staff, keep the supporting foot on the ground, and preserve the costume and transparent background."
     },
     "running-left": {
       "origin": "retained original artwork; complete component extraction",

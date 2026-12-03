@@ -20,6 +20,16 @@
 > DeepSeek balance bar whose "today" figure comes from the platform usage endpoint.
 > Install: `dsh plugin --profile desktop add <path-to-this-repo>`.
 
+## 独立 Windows 浮窗
+
+打开 `AstraYaoPets.exe` 会并排显示耀嘉音和带小豆版。每个浮窗都可以拖动，右键可选动作或关闭。自动播放会轮换数手指、托腮转眼和待机。数手指和托腮转眼以 0.5 倍速播放，一轮分别为 1.64 秒和 2.06 秒。自动播放时，把鼠标移到角色上，单人版会提裙谢幕，带小豆版会蹲下摸猫。这两个动作都以 0.75 倍速播放，一轮 1.12 秒，也可以右键选中循环观看。重新打开程序可以找回已关闭的角色。
+
+如需自行构建，在本仓库目录执行以下命令。构建脚本使用 Windows 自带的 .NET Framework 编译器和 Python Pillow，把两张图集嵌入程序。带小豆的图集默认取自本机 Codex 安装目录，也可通过 `--duo-atlas` 指定。
+
+```powershell
+python desktop/build.py --output AstraYaoPets.exe
+```
+
 ## 两个身份
 
 | 你是 | 怎么用 | 需要的文件 |
@@ -121,7 +131,7 @@ Copy-Item pet.json, spritesheet.webp $dest
 | `turn/start` | 构思中（`review`） |
 | `tool/call`（有工具在跑） | 执行中（`running`） |
 | `ask_user_question` / `exit_plan_mode` / `approval/asked` | 候场中（`waiting`） |
-| `turn/end` + `reason.kind === "completed"` | 后台待机 + 谢幕跳一下（`jumping`，5 秒内一次） |
+| `turn/end` + `reason.kind === "completed"` | 后台待机 + 提裙屈膝谢幕（`jumping`，5 秒内一次） |
 | 工具报错 / 异常结束 | 破音了（`failed`），点一下或开下一轮恢复 |
 | `turn/end` + `blocked` | 候场中 |
 | `turn/end` + `aborted` / `disposed` | 后台待机 |
@@ -217,7 +227,7 @@ Header: x-dsh-auth-token: <grant>
 | 0 | 待机（呼吸、眨眼） | 6 帧 / 160 ms |
 | 1–2 | 向右跑 / 向左跑 | 8 帧 / 120 ms |
 | 3 | 挥手 | 单击播 4 帧 / 200 ms |
-| 4 | 跳跃（收尾谢幕用） | 5 帧 / 140 ms |
+| 4 | 提裙屈膝谢幕 | 5 帧 / 140 ms |
 | 5 | 出错（低头、叹气） | 8 帧 / 140 ms |
 | 6 | 等待（托腮） | 6 帧 / 150 ms |
 | 7 | 执行中（专注、手指计数） | 6 帧 / 120 ms |

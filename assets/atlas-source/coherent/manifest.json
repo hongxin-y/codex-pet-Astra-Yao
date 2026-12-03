@@ -8,7 +8,7 @@
     1536,
     2288
   ],
-  "rgbaSha256": "3f0bc18369e1b56a1166606a85d1e0e6c13f82616ef5fb0b24a0fa971dc00531",
+  "rgbaSha256": "0e6d9f4965ede1c9c95d04969a3fe2e433ca18de12fe370e20e0e67666af023c",
   "rows": [
     {
       "row": 0,
@@ -43,7 +43,7 @@
       "state": "jumping",
       "frames": 5,
       "file": "rows/04-jumping.png",
-      "sha256": "315c3c287d899e9c6cceb344461e2c192767086aa05d53f9912e9a6a310a7b69"
+      "sha256": "f8c2a11cb2f8579dee7f6e89aa87dd66fdd53c07060dc78c42a3ca34218a90da"
     },
     {
       "row": 5,

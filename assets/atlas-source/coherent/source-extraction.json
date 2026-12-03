@@ -242,53 +242,36 @@
     ]
   },
   "jumping": {
-    "source": "C:\\Users\\18918\\.codex\\generated_images\\01a16c76-a945-7131-a8f9-110d008b419d\\exec-14591125-6a33-4eaf-a9ee-252e19570698.png",
+    "source": "assets/atlas-source/coherent/raw/curtsy.png",
     "sourceSize": [
-      1355,
-      1161
+      2087,
+      754
     ],
     "boxes": [
       [
-        44,
-        59,
-        378,
-        498
+        113,
+        17,
+        505,
+        694
       ],
       [
-        480,
-        48,
-        403,
-        487
+        784,
+        17,
+        520,
+        694
       ],
       [
-        909,
-        44,
-        413,
-        461
-      ],
-      [
-        45,
-        615,
-        403,
-        472
-      ],
-      [
-        496,
-        618,
-        366,
-        503
+        1497,
+        18,
+        499,
+        693
       ]
     ],
+    "bounds": "x, y, width, height at alpha > 60",
     "touches": [
       false,
       false,
-      false,
-      false,
       false
-    ],
-    "stripSize": [
-      2225,
-      545
     ]
   },
   "failed": {

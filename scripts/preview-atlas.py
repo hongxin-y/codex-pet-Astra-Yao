@@ -85,7 +85,7 @@ def render():
 <small>固定窗口裁切，不做逐格包围盒拟合。头部转动会改变投影；重点比较固定的裙摆、腿脚、法杖及动作切换。</small>
 <script>
 const image=new Image();image.src='data:image/webp;base64,ATLAS';
-const names=['待机','向右跑','向左跑','挥手','跳跃','失败','等待','工作','检查','16 向注视'];
+const names=['待机','向右跑','向左跑','挥手','屈膝谢幕','失败','等待','工作','检查','16 向注视'];
 const counts=[6,8,8,4,5,8,6,6,6,16], intervals=[160,120,120,200,140,140,150,120,360,180];
 const select=document.querySelector('#state'),canvas=document.querySelector('#current'),ctx=canvas.getContext('2d');
 let row=0,index=0,playing=true,last=0,clickUntil=0;names.forEach((name,i)=>select.add(new Option(name,i)));

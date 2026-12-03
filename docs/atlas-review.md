@@ -1,6 +1,10 @@
 # 图集修复与逐帧复核
 
-本轮完成于 2026-10-25。所有行列坐标从 0 开始。
+2026-12-03 更新了单人版第 4 行。五帧依次为待机、提裙收腿、屈膝低头、起身松手、待机。首尾使用同一待机格，五帧支撑脚的可见鞋底均落在 y=200（alpha > 64）。[动作预览](atlas-qa/jumping.gif)
+
+## 2026-10-25 图集修复记录
+
+下列跳跃测量与哈希记录的是当时的版本。最新源图及逐行哈希见 [构建清单](../assets/atlas-source/coherent/manifest.json)。所有行列坐标从 0 开始。
 
 本次修复覆盖整张图集的提取、定位和打包。挥手、跳跃、失败、等待、工作、检查及 16 向注视使用新的完整人物动作组；待机保留同一完整母帧与闭眼帧，跑步保留原动作源并重新完整提取。
 
@@ -55,6 +59,6 @@ python -B test/pack_atlas_test.py
 
 打包和 GIF/裁块预览依赖 Python + Pillow；MP4 额外使用 opencv-python 和 numpy。`PYTHON` 环境变量可指定打包运行时。
 
-[全动作 GIF](atlas-qa/all-states.gif) · [MP4](atlas-qa/all-states.mp4) · [待机→跳跃→待机](atlas-qa/idle-jump-idle.gif) · [待机→挥手→待机](atlas-qa/idle-wave-idle.gif) · [方向循环](atlas-qa/look-loop.gif)
+[全动作 GIF](atlas-qa/all-states.gif) · [MP4](atlas-qa/all-states.mp4) · [待机→屈膝谢幕→待机](atlas-qa/idle-jump-idle.gif) · [待机→挥手→待机](atlas-qa/idle-wave-idle.gif) · [方向循环](atlas-qa/look-loop.gif)
 
 原始生成图与已注册条带、提取边界、变换记录保存在 `assets/atlas-source/coherent/`。`generation.json` 区分原始完整提示词与归档摘要；旧源目录仅供历史参考，正式构建不再读取。

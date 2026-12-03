@@ -16,7 +16,7 @@ C:\Users\<你的用户名>\.codex\pets\<pet-id>\
 本宠物建议使用：
 
 ```text
-C:\Users\yangh6\.codex\pets\astra-yao\
+%USERPROFILE%\.codex\pets\astra-yao\
 ```
 
 目录中至少需要两个文件：
@@ -32,14 +32,14 @@ astra-yao/
 在 PowerShell 中运行：
 
 ```powershell
-$source = "C:\repos\codex-pet-Astra-Yao-main\codex-pet-Astra-Yao-main"
+$source = "."
 Copy-Item -Path $source -Destination "$env:USERPROFILE\.codex\pets\astra-yao" -Recurse -Force
 ```
 
 安装后目录应为：
 
 ```text
-C:\Users\yangh6\.codex\pets\astra-yao\
+%USERPROFILE%\.codex\pets\astra-yao\
 |-- pet.json
 `-- spritesheet.webp
 ```

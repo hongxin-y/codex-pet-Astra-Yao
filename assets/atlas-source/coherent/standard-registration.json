@@ -28,16 +28,33 @@
     ]
   },
   "jumping": {
-    "xTranslation": 10,
-    "yTranslation": 0,
-    "desiredXTranslation": 10,
-    "sourceTorsoCenters": [
-      84.2,
-      88.6,
-      91.7,
-      85.9,
-      84.3
-    ]
+    "columns": [
+      "idle[0]",
+      "curtsy[0]",
+      "curtsy[1]",
+      "curtsy[2]",
+      "idle[0]"
+    ],
+    "sourceAnchors": [
+      [
+        191,
+        17
+      ],
+      [
+        862,
+        17
+      ],
+      [
+        1576,
+        17
+      ]
+    ],
+    "cellAnchor": [
+      58,
+      6
+    ],
+    "scale": 0.28097982708933716,
+    "resampling": "Pillow EXTENT bicubic at 4x cell size, then Lanczos to 192x208; clear RGBA at alpha < 8"
   },
   "review": {
     "xTranslation": 10,
