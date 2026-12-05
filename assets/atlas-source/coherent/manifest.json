@@ -8,7 +8,7 @@
     1536,
     2288
   ],
-  "rgbaSha256": "0e6d9f4965ede1c9c95d04969a3fe2e433ca18de12fe370e20e0e67666af023c",
+  "rgbaSha256": "dea44f5a6a6935b2afa6537b86205ab97dadfb0fa97c80939594a509c3ef0c20",
   "rows": [
     {
       "row": 0,
@@ -22,7 +22,7 @@
       "state": "running-right",
       "frames": 8,
       "file": "rows/01-running-right.png",
-      "sha256": "f0158b2586c34797290b326527e4d43fbcaf0205f23426485c5c1e290b620ab6"
+      "sha256": "b1184e320db9c9088737ceaf2e79cfca1cf1a5888531dac2c2d1bff9c69a9c2f"
     },
     {
       "row": 2,
