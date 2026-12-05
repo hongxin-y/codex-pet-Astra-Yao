@@ -19,23 +19,16 @@ namespace AstraYao.Desktop
         private static void Main()
         {
             var app = new Application { ShutdownMode = ShutdownMode.OnLastWindowClose };
-            string[] ids = { "jiayin", "jiayin-xiaodou" };
-            string[] names = { "耀嘉音", "耀嘉音与小豆" };
+            bool created;
+            var instance = new Mutex(false, @"Local\AstraYao.Desktop.jiayin", out created);
+            if (!created) { instance.Dispose(); return; }
+            var window = new PetWindow("jiayin", "耀嘉音");
+            window.Closed += delegate { instance.Dispose(); };
             Rect work = SystemParameters.WorkArea;
-            for (int i = 0; i < ids.Length; i++)
-            {
-                // Each version can be closed and reopened independently by relaunching.
-                bool created;
-                var instance = new Mutex(false, @"Local\AstraYao.Desktop." + ids[i], out created);
-                if (!created) { instance.Dispose(); continue; }
-                var window = new PetWindow(ids[i], names[i]);
-                window.Closed += delegate { instance.Dispose(); };
-                double desired = work.Left + work.Width / 2 + (i == 0 ? -206 : 14);
-                window.Left = Math.Max(work.Left, Math.Min(desired, work.Right - window.Width));
-                window.Top = Math.Max(work.Top, work.Bottom - window.Height - 22);
-                window.Show();
-            }
-            if (app.Windows.Count > 0) app.Run();
+            window.Left = work.Left + Math.Max(0, (work.Width - window.Width) / 2);
+            window.Top = Math.Max(work.Top, work.Bottom - window.Height - 22);
+            window.Show();
+            app.Run();
         }
     }
 
@@ -71,7 +64,7 @@ namespace AstraYao.Desktop
 
         internal PetWindow(string id, string name)
         {
-            hoverName = id == "jiayin" ? "提裙谢幕" : "蹲下摸小豆";
+            hoverName = "提裙谢幕";
             Title = name;
             Width = CellWidth; Height = CellHeight;
             WindowStyle = WindowStyle.None;
